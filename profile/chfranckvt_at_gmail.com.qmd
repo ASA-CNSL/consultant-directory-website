@@ -1,0 +1,15 @@
+---
+title: 'Chris Franck'
+params:
+  profile_name: 'Chris Franck'
+  profile_email: 'chfranckvt@gmail.com'
+  profile_location: 'Blacksburg, Virginia'
+  profile_website: 'https://chris-franck.com/'
+  profile_degree: 'PhD / ScD, Statistics'
+  profile_context: 'Academic / research'
+  profile_language: 'English'
+  profile_expertise: 'Bayesian Methods, Biostatistics, Machine Learning'
+  profile_appspec: 'Health & Medical Research, Technical Writing & Editing, Behavioral Economics'
+---
+
+{{< include .profile.qmd >}}

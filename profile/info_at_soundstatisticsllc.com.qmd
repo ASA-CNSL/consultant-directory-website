@@ -1,0 +1,15 @@
+---
+title: 'Katherine Davis'
+params:
+  profile_name: 'Katherine Davis'
+  profile_email: 'info@soundstatisticsllc.com'
+  profile_location: 'Seattle/WA/Pacific Northwest'
+  profile_website: 'https://www.soundstatisticsllc.com/'
+  profile_degree: 'PhD / ScD, Biostatistics'
+  profile_context: 'Academic / research, Industry, Non-profit'
+  profile_language: 'English, French'
+  profile_expertise: 'Biostatistics, Causal Inference, Market Research'
+  profile_appspec: 'Disability Statistics, Epidemiology, Health & Medical Research'
+---
+
+{{< include .profile.qmd >}}

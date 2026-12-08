@@ -1,0 +1,15 @@
+---
+title: 'Mary Kwasny'
+params:
+  profile_name: 'Mary Kwasny'
+  profile_email: 'mgkwasny@sbcglobal.net'
+  profile_location: '(not specified)'
+  profile_website: 'not specified'
+  profile_degree: 'PhD / ScD, Biostatistics'
+  profile_context: 'Academic / research, Non-profit'
+  profile_language: 'English'
+  profile_expertise: 'Biostatistics, Statistical Training, General Consulting'
+  profile_appspec: 'Clinical Trials, Health & Medical Research, Public Health'
+---
+
+{{< include .profile.qmd >}}

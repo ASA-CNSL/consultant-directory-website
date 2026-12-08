@@ -1,0 +1,15 @@
+---
+title: 'David P. Miller'
+params:
+  profile_name: 'David P. Miller'
+  profile_email: 'dave@dpmbiostat.com'
+  profile_location: 'San Francisco Bay Area'
+  profile_website: 'https://dpmbiostat.com/'
+  profile_degree: 'NA, Statistics'
+  profile_context: 'Industry'
+  profile_language: 'English'
+  profile_expertise: 'Biostatistics'
+  profile_appspec: 'Medical Device and Diagnostics, Regulatory Strategy'
+---
+
+{{< include .profile.qmd >}}

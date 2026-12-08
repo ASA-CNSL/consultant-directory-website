@@ -1,0 +1,15 @@
+---
+title: 'Nora M. Bello'
+params:
+  profile_name: 'Nora M. Bello'
+  profile_email: 'norambello@gmail.com'
+  profile_location: 'Columbus, OH'
+  profile_website: 'https://www.ars.usda.gov/northeast-area/people/nora-m-bello/'
+  profile_degree: 'PhD / ScD, (field not specified)'
+  profile_context: 'Academic / research, Industry, Government'
+  profile_language: 'English, Spanish'
+  profile_expertise: 'Bayesian Methods, Causal Inference, Experimental Design, Statistical Training, Hierarchical models, mixed models'
+  profile_appspec: 'Agriculture, Biological Sciences, Epidemiology'
+---
+
+{{< include .profile.qmd >}}
