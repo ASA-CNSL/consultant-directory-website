@@ -1,0 +1,15 @@
+---
+title: 'Michael Harris, MS, MAS'
+params:
+  profile_name: 'Michael Harris, MS, MAS'
+  profile_email: 'michael@statswithr.com'
+  profile_location: 'Charleston, South Carolina'
+  profile_website: 'https://www.statswithr.com/consulting'
+  profile_degree: 'MS / MA, Applied Statistics'
+  profile_context: 'Academic / research, Industry, Non-profit'
+  profile_language: 'English'
+  profile_expertise: 'Biostatistics, Data Management, Graphics'
+  profile_appspec: 'Disability Statistics, Health & Medical Research, Public Health'
+---
+
+{{< include .profile.qmd >}}

@@ -1,0 +1,15 @@
+{
+  "hash": "a32b43ad7af0149c97f68b35f4d992b2",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Michael Harris, MS, MAS'\nparams:\n  profile_name: 'Michael Harris, MS, MAS'\n  profile_email: 'michael@statswithr.com'\n  profile_location: 'Charleston, South Carolina'\n  profile_website: 'https://www.statswithr.com/consulting'\n  profile_degree: 'MS / MA, Applied Statistics'\n  profile_context: 'Academic / research, Industry, Non-profit'\n  profile_language: 'English'\n  profile_expertise: 'Biostatistics, Data Management, Graphics'\n  profile_appspec: 'Disability Statistics, Health & Medical Research, Public Health'\n---\n\n---\nparams:\n  profile_name: Neal Fultz\n  profile_email: neal@njnm.co\n  profile_location: Los Angeles, CA\n  profile_website: https://linkedin.com/in/nfultz\n  profile_degree: PhD, UCLA\n  profile_context: Academic / Industry\n  profile_language: English\n  profile_expertise: Default\n  profile_appspec: Default \n---\n\n\n\n  * Location: Charleston\\, South Carolina\n  * Contact: [michael@statswithr\\.com](michael@statswithr\\.com) \n  * Website: [https://www.statswithr.com/consulting](https://www.statswithr.com/consulting)\n  * Degree: MS / MA, Applied Statistics\n  * Typical Consulting Context: Academic / research, Industry, Non-profit\n  * Language(s): English\n  * Expertise (top 3): Biostatistics, Data Management, Graphics\n  * Application specializations (top 3): Disability Statistics, Health & Medical Research, Public Health \n  \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

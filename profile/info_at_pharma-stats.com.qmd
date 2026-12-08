@@ -1,0 +1,15 @@
+---
+title: 'Dr Nirali Mehta, PhD'
+params:
+  profile_name: 'Dr Nirali Mehta, PhD'
+  profile_email: 'info@pharma-stats.com'
+  profile_location: '(not specified)'
+  profile_website: 'https://pharma-stats.com/'
+  profile_degree: 'PhD / ScD, (field not specified)'
+  profile_context: 'Industry'
+  profile_language: 'English, Hindi, Gujarati'
+  profile_expertise: 'Bayesian Methods, Biostatistics, Experimental Design'
+  profile_appspec: 'Clinical Trials, Health & Medical Research, Pharmaceutical Industry'
+---
+
+{{< include .profile.qmd >}}
