@@ -1,0 +1,15 @@
+{
+  "hash": "c89267157a8fec1f43a7ecc75a7e8d36",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Chris Franck'\nparams:\n  profile_name: 'Chris Franck'\n  profile_email: 'chfranckvt@gmail.com'\n  profile_location: 'Blacksburg, Virginia'\n  profile_website: 'https://chris-franck.com/'\n  profile_degree: 'PhD / ScD, Statistics'\n  profile_context: 'Academic / research'\n  profile_language: 'English'\n  profile_expertise: 'Bayesian Methods, Biostatistics, Machine Learning'\n  profile_appspec: 'Health & Medical Research, Technical Writing & Editing, Behavioral Economics'\n---\n\n---\nparams:\n  profile_name: Neal Fultz\n  profile_email: neal@njnm.co\n  profile_location: Los Angeles, CA\n  profile_website: https://linkedin.com/in/nfultz\n  profile_degree: PhD, UCLA\n  profile_context: Academic / Industry\n  profile_language: English\n  profile_expertise: Default\n  profile_appspec: Default \n---\n\n\n\n  * Location: Blacksburg\\, Virginia\n  * Contact: [chfranckvt@gmail\\.com](chfranckvt@gmail\\.com) \n  * Website: [https://chris-franck.com/](https://chris-franck.com/)\n  * Degree: PhD / ScD, Statistics\n  * Typical Consulting Context: Academic / research\n  * Language(s): English\n  * Expertise (top 3): Bayesian Methods, Biostatistics, Machine Learning\n  * Application specializations (top 3): Health & Medical Research, Technical Writing & Editing, Behavioral Economics \n  \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

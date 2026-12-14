@@ -1,0 +1,15 @@
+{
+  "hash": "afe8585519a6e7c29cbf34d4f605e482",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Nora M. Bello'\nparams:\n  profile_name: 'Nora M. Bello'\n  profile_email: 'norambello@gmail.com'\n  profile_location: 'Columbus, OH'\n  profile_website: 'https://www.ars.usda.gov/northeast-area/people/nora-m-bello/'\n  profile_degree: 'PhD / ScD, (field not specified)'\n  profile_context: 'Academic / research, Industry, Government'\n  profile_language: 'English, Spanish'\n  profile_expertise: 'Bayesian Methods, Causal Inference, Experimental Design, Statistical Training, Hierarchical models, mixed models'\n  profile_appspec: 'Agriculture, Biological Sciences, Epidemiology'\n---\n\n---\nparams:\n  profile_name: Neal Fultz\n  profile_email: neal@njnm.co\n  profile_location: Los Angeles, CA\n  profile_website: https://linkedin.com/in/nfultz\n  profile_degree: PhD, UCLA\n  profile_context: Academic / Industry\n  profile_language: English\n  profile_expertise: Default\n  profile_appspec: Default \n---\n\n\n\n  * Location: Columbus\\, OH\n  * Contact: [norambello@gmail\\.com](norambello@gmail\\.com) \n  * Website: [https://www.ars.usda.gov/northeast-area/people/nora-m-bello/](https://www.ars.usda.gov/northeast-area/people/nora-m-bello/)\n  * Degree: PhD / ScD, (field not specified)\n  * Typical Consulting Context: Academic / research, Industry, Government\n  * Language(s): English, Spanish\n  * Expertise (top 3): Bayesian Methods, Causal Inference, Experimental Design, Statistical Training, Hierarchical models, mixed models\n  * Application specializations (top 3): Agriculture, Biological Sciences, Epidemiology \n  \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

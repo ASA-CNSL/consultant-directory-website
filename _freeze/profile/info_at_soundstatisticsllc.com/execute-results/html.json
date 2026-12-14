@@ -1,0 +1,15 @@
+{
+  "hash": "7a4ea9a653c96323f5e7d1dbe1831b77",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Katherine Davis'\nparams:\n  profile_name: 'Katherine Davis'\n  profile_email: 'info@soundstatisticsllc.com'\n  profile_location: 'Seattle/WA/Pacific Northwest'\n  profile_website: 'https://www.soundstatisticsllc.com/'\n  profile_degree: 'PhD / ScD, Biostatistics'\n  profile_context: 'Academic / research, Industry, Non-profit'\n  profile_language: 'English, French'\n  profile_expertise: 'Biostatistics, Causal Inference, Market Research'\n  profile_appspec: 'Disability Statistics, Epidemiology, Health & Medical Research'\n---\n\n---\nparams:\n  profile_name: Neal Fultz\n  profile_email: neal@njnm.co\n  profile_location: Los Angeles, CA\n  profile_website: https://linkedin.com/in/nfultz\n  profile_degree: PhD, UCLA\n  profile_context: Academic / Industry\n  profile_language: English\n  profile_expertise: Default\n  profile_appspec: Default \n---\n\n\n\n  * Location: Seattle/WA/Pacific Northwest\n  * Contact: [info@soundstatisticsllc\\.com](info@soundstatisticsllc\\.com) \n  * Website: [https://www.soundstatisticsllc.com/](https://www.soundstatisticsllc.com/)\n  * Degree: PhD / ScD, Biostatistics\n  * Typical Consulting Context: Academic / research, Industry, Non-profit\n  * Language(s): English, French\n  * Expertise (top 3): Biostatistics, Causal Inference, Market Research\n  * Application specializations (top 3): Disability Statistics, Epidemiology, Health & Medical Research \n  \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
